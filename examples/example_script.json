@@ -1,0 +1,33 @@
+{
+  "_comment": "Minimal demo showing all three scene modes. Replace the image/ref_image paths with your own art before running — none are bundled with this repo.",
+  "voice": "zh-CN-XiaoyiNeural",
+  "scenes": [
+    {
+      "id": "intro",
+      "narration": "大家好，欢迎收看第一集！",
+      "caption": "大家好，欢迎收看第一集！",
+      "image": "assets/my_project/intro.png",
+      "pan": "in",
+      "duration": 5,
+      "_mode": "free — static image with Ken-Burns zoom-in, no API call"
+    },
+    {
+      "id": "key_moment",
+      "narration": "就在这一刻，一切都变了。",
+      "caption": "就在这一刻，一切都变了。",
+      "prompt": "主角猛地转身，表情震惊，背景光线骤变，电影感构图，动漫风格",
+      "ref_image": "assets/my_project/character_ref.png",
+      "duration": 5,
+      "_mode": "paid — this is a scene that actually needs motion, generated via Seedance"
+    },
+    {
+      "id": "outro",
+      "narration": "我们下集再见！",
+      "caption": "我们下集再见！",
+      "image": "assets/my_project/outro.png",
+      "pan": "out",
+      "duration": 5,
+      "_mode": "free — static image with Ken-Burns zoom-out, no API call"
+    }
+  ]
+}
